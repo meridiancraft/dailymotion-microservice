@@ -23,4 +23,5 @@ RUN ["rm", "-rf", "./src"]
 ENV PORT=3001
 EXPOSE ${PORT}
 
-CMD ["node", "./bin/app"]
+ARG RUN_PATH=./bin/app
+CMD ["node", ${RUN_PATH}]
